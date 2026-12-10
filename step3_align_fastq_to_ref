@@ -11,7 +11,7 @@
 #SBATCH --job-name=align_to_ref
 #SBATCH --output=logs/4p_align_%A_%a.out
 #SBATCH --error=logs/4p_align_%A_%a.err
-#SBATCH --array=1-879%20
+#SBATCH --array=1-863%20
 
 # if any variable is undefined, end the script
 set -euo pipefail
@@ -29,9 +29,9 @@ set -u
 
 
 # Specify directories and split FASTQ files
-READDIR="/private/groups/kaylab/popoolation2/populations/fullpops/JR4/4p_fastq_split"
-REF="/private/groups/kaylab/popoolation2/populations/scaffolded_assemblies/LPJR3B2_primary_scaffolds_final.fa"
-OUTDIR="/private/groups/kaylab/popoolation2/populations/fullpops/JR4/pop4p_bam_output"
+READDIR="/private/groups/kaylab/LPJRpoolGWAS/poolseq/filtered_fastqs/split_fastqs/4p_fastq_split"
+REF="/private/groups/kaylab/LPJRpoolGWAS/poolseq/filtered_fastqs/primary.fa"
+OUTDIR="/private/groups/kaylab/LPJRpoolGWAS/poolseq/JR4/bams"
 
 mkdir -p "$OUTDIR" logs
 
