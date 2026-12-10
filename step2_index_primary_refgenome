@@ -33,7 +33,7 @@ echo "Script started at: $START_TIME"
 # primary command to run index over the reference genome
 # this function prepares a reference genome is FASTA format for fast alignment by creating an FM-index that includes several files.
 # this later allows for rapid mapping of short sequencing reads to the reference. 
-bwa index LPJR3B2_primary_scaffolds_final.fa  
+bwa index primary.fa
 
 echo "index complete"
 
