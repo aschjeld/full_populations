@@ -30,7 +30,7 @@ set -u
 
 # Specify directories and split FASTQ files
 READDIR="/private/groups/kaylab/LPJRpoolGWAS/poolseq/filtered_fastqs/split_fastqs/4p_fastq_split"
-REF="/private/groups/kaylab/LPJRpoolGWAS/poolseq/filtered_fastqs/primary.fa"
+REF="/private/groups/kaylab/LPJRpoolGWAS/poolseq/filtered_fastqs/primary"
 OUTDIR="/private/groups/kaylab/LPJRpoolGWAS/poolseq/JR4/bams"
 
 mkdir -p "$OUTDIR" logs
